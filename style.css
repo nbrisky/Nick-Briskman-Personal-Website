@@ -301,7 +301,8 @@ p {
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
-.linkedin {
+.linkedin,
+.linkedin:visited {
   background-color: #0077b5;
   color: white;
 }
@@ -311,22 +312,14 @@ p {
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
 }
 
-.youtube {
-  background-color: #ff0000;
-  color: white;
-}
-.youtube:hover {
-  background-color: #cc0000;
-  transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
-}
-
-.resume {
-  background-color: #444;
-  color: white;
+.resume,
+.resume:visited {
+  background-color: #ffffff;
+  color: #1e4fa8;
 }
 .resume:hover {
-  background-color: #666;
+  background-color: #eaf4ff;
+  color: #163d85;
   transform: translateY(-3px);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
 }
@@ -373,6 +366,12 @@ p {
 .certificate-gallery img:hover {
   transform: scale(1.03);
   box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.certificate-gallery img.featured-cert {
+  width: 520px;
+  flex: 0 1 520px;
+  max-width: 100%;
 }
 
 .case-comp-cert {
