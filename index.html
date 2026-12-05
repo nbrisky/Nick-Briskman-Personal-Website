@@ -6,7 +6,9 @@
   <title>Nicholas Briskman | Personal Website</title>
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
   <style>
     html {
       scroll-behavior: smooth;
@@ -17,6 +19,7 @@
 
   <!-- Navbar -->
   <nav>
+    <a href="#home" class="nav-brand">Nicholas Briskman</a>
     <button class="mobile-menu-toggle" aria-label="Toggle menu">
       <span></span>
       <span></span>
@@ -34,7 +37,10 @@
 
   <!-- Home Section -->
   <section id="home" class="container hero-section content-section">
+    <div class="hero-grid">
     <img src="your-headshot.jpeg" alt="Nicholas Briskman Headshot" class="headshot" />
+    <div class="hero-text">
+    <p class="eyebrow">Management Information Systems &nbsp;|&nbsp; Accounting &nbsp;|&nbsp; University of Arizona</p>
     <h1>Nicholas Briskman</h1>
     <p class="tagline">
       Welcome to my personal website! I'm a student at the University of Arizona, majoring in Management Information Systems at the Eller College of Management, where I also earned an accounting certificate. I'm now planning to pursue a Master of Accounting. My goal is to build a career in accounting and audit, where I can combine a strong accounting foundation with technology and data analytics. I thrive on creating value through innovation, collaboration, and integrity.
@@ -51,6 +57,8 @@
     <div class="links">
       <a href="https://www.linkedin.com/in/nicholas-briskman-01235128a" class="linkedin" target="_blank">LinkedIn</a>
       <a href="https://drive.google.com/file/d/1t5ul0M6JBOTfObxVZT4T0pBYQm7WqK0k/view?usp=sharing" class="resume" target="_blank">Resume</a>
+    </div>
+    </div>
     </div>
   </section>
 
@@ -260,6 +268,11 @@
         <p>Sheelah Kolhatkar</p>
       </div>
     </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Nicholas Briskman &nbsp;|&nbsp; <a href="mailto:nicholasbriskman@gmail.com">nicholasbriskman@gmail.com</a></p>
+  </footer>
 
   <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
     // Mobile menu toggle
@@ -290,7 +303,7 @@
     
     // Scroll highlighting
     const sections = document.querySelectorAll("section[id]");
-    const navLinksAll = document.querySelectorAll("nav a");
+    const navLinksAll = document.querySelectorAll(".nav-links a");
 
     window.addEventListener("scroll", () => {
       let current = "";
